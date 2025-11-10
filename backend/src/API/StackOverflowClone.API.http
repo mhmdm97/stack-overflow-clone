@@ -1,0 +1,6 @@
+@StackOverflowClone.API_HostAddress = http://localhost:5110
+
+GET {{StackOverflowClone.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
